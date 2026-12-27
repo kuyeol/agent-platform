@@ -25,15 +25,26 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-node@v4
         with:
-          python-version: '3.12'
+          node-version: '20'
 
-      - name: Install MkDocs Material
-        run: pip install mkdocs-material
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.2'
 
-      - name: Build docs
-        run: mkdocs build --strict
+      - name: Install Markdown converter
+        run: gem install kramdown-asciidoc --no-document
+
+      - name: Install Antora
+        working-directory: docs
+        run: npm install --no-package-lock --no-audit --no-fund
+
+      - name: Build Antora site
+        working-directory: docs
+        run: npm run build:site
+        env:
+          CI: true
 
       - uses: actions/upload-pages-artifact@v3
         with:

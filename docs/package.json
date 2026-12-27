@@ -1,0 +1,13 @@
+{
+  "name": "agent-platform-docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare:antora": "node scripts/prepare-antora-content.mjs",
+    "build:site": "node scripts/build-antora.mjs"
+  },
+  "devDependencies": {
+    "@antora/cli": "3.2.3",
+    "@antora/site-generator": "3.2.3"
+  }
+}

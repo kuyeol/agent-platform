@@ -1,0 +1,23 @@
+site:
+  title: Agent Platform 문서
+  start_page: agent-platform::ROOT:index.adoc
+
+content:
+  sources:
+    - url: ..
+      branches: HEAD
+      start_path: docs/.antora-generated
+
+ui:
+  bundle:
+    url: https://gitlab.com/antora/antora-ui-default/-/jobs/artifacts/master/raw/build/ui-bundle.zip?job=bundle-stable
+    snapshot: true
+  supplemental_files:
+    - ./ui/supplemental
+    - ./.antora-generated/ui
+
+output:
+  dir: ../site
+
+urls:
+  html_extension_style: indexify
