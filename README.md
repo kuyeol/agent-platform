@@ -3,8 +3,8 @@
 # 프로젝트 이동 중
 
 ## 배포 문서 미리보기
-```bash
-python -m mkdocs serve
+```shell
+.\site_run.ps1
 ```
 
 ## 진행 모듈

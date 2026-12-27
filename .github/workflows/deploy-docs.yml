@@ -6,7 +6,6 @@ on:
       - main
     paths:
       - 'docs/**'
-      - 'mkdocs.yml'
       - '.github/workflows/deploy-docs.yml'
   workflow_dispatch:
 
@@ -25,19 +24,27 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-node@v4
         with:
-          python-version: '3.12'
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: docs/package-lock.json
 
-      - name: Install MkDocs Material
-        run: pip install mkdocs-material
+      - name: Install Starlight dependencies
+        working-directory: docs
+        run: npm ci
 
-      - name: Build docs
-        run: mkdocs build --strict
+      - name: Build Starlight site
+        working-directory: docs
+        run: npm run build
+
+      - name: Validate generated site
+        working-directory: docs
+        run: npm run validate
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: docs/dist
 
   deploy:
     environment:

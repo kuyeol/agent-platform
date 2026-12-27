@@ -1,0 +1,17 @@
+{
+  "name": "agent-platform-docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "validate": "node scripts/validate-starlight-output.mjs"
+  },
+  "devDependencies": {
+    "@astrojs/starlight": "0.43.4",
+    "astro": "7.5.3",
+    "mermaid": "13.0.0",
+    "starlight-openapi": "0.27.3"
+  }
+}

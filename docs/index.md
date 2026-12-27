@@ -1,52 +1,31 @@
-# Agent Platform 문서
+---
+title: "Agent Platform 문서"
+---
 
-!!! info "작성 예정"
-    이 포털은 모듈 이관 후 확인된 프로젝트 정보와 문서를 모으기 위한 스켈레톤입니다.
+:::note[작성 예정]
+이 포털은 현재 프로젝트 문서 스켈레톤입니다. 확인되지 않은 설명과 기술 세부는 작성 예정 상태로 유지합니다.
+:::
 
-<!-- 작성 가이드: 프로젝트 배경과 원칙은 저장소에서 검증 가능한 정보만 작성합니다. -->
+## 주요 문서 바로가기
 
-## 프로젝트 배경
+| 찾는 내용 | 시작 문서 |
+| --- | --- |
+| 프로젝트 전체 구조 | [아키텍처 개요](architecture/overview/) |
+| 모듈 이관 맥락 | [이관 이야기](architecture/migration-story/) |
+| 설계 근거 | [설계 의사결정](architecture/decisions/) |
+| API 및 이벤트 | [통합 허브](api/) · [API Reference](api/reference/) |
+| 서비스 및 플러그인 | 아래의 도메인별 모듈 문서 또는 사이드바의 Services·Plugins 항목 |
 
-[작성 예정]
-
-## 핵심 설계 원칙
-
-- [작성 예정]
-
-## 도메인 및 모듈
+## 도메인별 모듈 문서
 
 | 분류 | 모듈 | 요약 문서 |
 | --- | --- | --- |
-| AI | ai-chat-service | [문서](services/ai/ai-chat-service/index.md) |
-| AI | rag-service | [문서](services/ai/rag-service/index.md) |
-| Identity | auth-service | [문서](services/identity/auth-service/index.md) |
-| Identity | keycloak-user-query-service | [문서](services/identity/keycloak-user-query-service/index.md) |
-| Security | app-secret-manager | [문서](services/security/app-secret-manager/index.md) |
-| Security | vault-unseal-service | [문서](services/security/vault-unseal-service/index.md) |
-| Platform | storage-service | [문서](services/platform/storage-service/index.md) |
-| Platform | docker-agent | [문서](services/platform/docker-agent/index.md) |
-| Plugin | keycloak-kafka-spi | [문서](plugins/keycloak-kafka-spi/index.md) |
-
-## 기술 스택 매트릭스
-
-| 모듈 | 언어 | 프레임워크 | 연동 인프라 | 버전 |
-| --- | --- | --- | --- | --- |
-| ai-chat-service | [작성 예정] | [작성 예정] | [작성 예정] | [작성 예정] |
-| rag-service | [작성 예정] | [작성 예정] | [작성 예정] | [작성 예정] |
-| auth-service | [작성 예정] | [작성 예정] | [작성 예정] | [작성 예정] |
-| keycloak-user-query-service | [작성 예정] | [작성 예정] | [작성 예정] | [작성 예정] |
-| app-secret-manager | [작성 예정] | [작성 예정] | [작성 예정] | [작성 예정] |
-| vault-unseal-service | [작성 예정] | [작성 예정] | [작성 예정] | [작성 예정] |
-| storage-service | [작성 예정] | [작성 예정] | [작성 예정] | [작성 예정] |
-| docker-agent | [작성 예정] | [작성 예정] | [작성 예정] | [작성 예정] |
-| keycloak-kafka-spi | [작성 예정] | [작성 예정] | [작성 예정] | [작성 예정] |
-
-## 성과 및 트러블슈팅
-
-### 대표 성과
-
-[작성 예정]
-
-### 주요 트러블슈팅
-
-[작성 예정]
+| AI | ai-chat-service | [문서](services/ai/ai-chat-service/) |
+| AI | rag-service | [문서](services/ai/rag-service/) |
+| Identity | auth-service | [문서](services/identity/auth-service/) |
+| Identity | keycloak-user-query-service | [문서](services/identity/keycloak-user-query-service/) |
+| Security | app-secret-manager | [문서](services/security/app-secret-manager/) |
+| Security | vault-unseal-service | [문서](services/security/vault-unseal-service/) |
+| Platform | storage-service | [문서](services/platform/storage-service/) |
+| Platform | docker-agent | [문서](services/platform/docker-agent/) |
+| Plugin | keycloak-kafka-spi | [문서](plugins/keycloak-kafka-spi/) |

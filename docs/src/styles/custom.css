@@ -1,0 +1,291 @@
+:root {
+  color-scheme: dark;
+  --sl-color-bg: #131314;
+  --sl-color-bg-nav: #131314;
+  --sl-color-bg-sidebar: #131314;
+  --sl-color-hairline: #2e3035;
+  --sl-color-hairline-light: #2e3035;
+  --sl-color-gray-1: #e8eaed;
+  --sl-color-gray-2: #c4c7c5;
+  --sl-color-gray-3: #c4c7c5;
+  --sl-color-gray-4: #8d9297;
+  --sl-color-gray-5: #2e3035;
+  --sl-color-gray-6: #1e1f22;
+  --sl-color-accent-low: #172336;
+  --sl-color-accent: #8ab4f8;
+  --sl-color-accent-high: #c2d7ff;
+  --sl-color-text: #e8eaed;
+  --sl-color-text-accent: #8ab4f8;
+  --sl-content-width: 64rem;
+  --sl-font: Inter, 'Noto Sans KR', system-ui, sans-serif;
+  --sl-font-mono: 'JetBrains Mono', 'Noto Sans Mono', monospace;
+
+  --sl-openapi-method-bg-get: #193a2c;
+  --sl-openapi-method-border-get: #3e9b69;
+  --sl-openapi-method-bg-post: #17324b;
+  --sl-openapi-method-border-post: #4c93d6;
+  --sl-openapi-method-bg-put: #453b1c;
+  --sl-openapi-method-border-put: #ba9b37;
+  --sl-openapi-method-bg-patch: #453b1c;
+  --sl-openapi-method-border-patch: #ba9b37;
+  --sl-openapi-method-bg-delete: #452622;
+  --sl-openapi-method-border-delete: #ea6f66;
+}
+
+html,
+body {
+  background: #131314;
+  color: #e8eaed;
+}
+
+.sl-markdown-content {
+  color: #e8eaed;
+  line-height: 1.8;
+}
+
+.sl-markdown-content h1,
+.sl-markdown-content h2,
+.sl-markdown-content h3,
+.sl-markdown-content h4 {
+  color: #e8eaed;
+  letter-spacing: -0.02em;
+}
+
+.sl-markdown-content a {
+  color: #8ab4f8;
+}
+
+.sl-markdown-content :not(pre) > code {
+  border: 1px solid #2e3035;
+  border-radius: 0.4rem;
+  background: #26272b;
+  color: #c4e7ff;
+  padding: 0.12em 0.38em;
+}
+
+.sl-markdown-content pre,
+.expressive-code figure {
+  border: 1px solid #2e3035;
+  border-radius: 0.75rem;
+  background: #1e1f22;
+}
+
+.sl-markdown-content table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.sl-markdown-content th,
+.sl-markdown-content td {
+  border-color: #2e3035;
+  color: #e8eaed;
+}
+
+.sl-markdown-content .starlight-aside {
+  border: 1px solid #2d4466;
+  border-radius: 10px;
+  background: #172336;
+  color: #c4c7c5;
+}
+
+.sl-markdown-content .starlight-aside__title,
+.sl-markdown-content .starlight-aside a {
+  color: #8ab4f8;
+}
+
+.sl-markdown-content .starlight-aside code {
+  border-color: #2d4466;
+  background: #26272b;
+  color: #c4e7ff;
+}
+
+.sl-markdown-content details {
+  border: 1px solid #2e3035;
+  border-radius: 0.65rem;
+  background: #1e1f22;
+  padding: 0.85rem 1rem;
+}
+
+.sl-markdown-content details > summary {
+  color: #e8eaed;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.sl-markdown-content pre.mermaid {
+  overflow-x: auto;
+  border: 1px solid #2e3035;
+  border-radius: 0.75rem;
+  background: #1e1f22;
+  padding: 1rem;
+  text-align: center;
+}
+
+.sl-markdown-content pre.mermaid svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.sl-markdown-content pre.mermaid[data-render-error='true'] {
+  color: #ea6f66;
+}
+
+.sl-openapi-operation-description {
+  overflow: hidden;
+  border: 1px solid #2e3035;
+  border-radius: 0.75rem;
+  background: #1e1f22;
+}
+
+.sl-openapi-operation-description-header {
+  align-items: center;
+  border-bottom-color: #2e3035;
+  background: #1e1f22;
+  padding: 0.8rem 1rem;
+}
+
+.sl-openapi-operation-method {
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.sl-openapi-operation-method-badge {
+  min-width: 3.75rem;
+  justify-content: center;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  letter-spacing: 0.03em;
+  padding: 0.25rem 0.65rem;
+}
+
+.sl-openapi-operation-method-badge.delete {
+  color: #ea6f66;
+}
+
+.sl-openapi-operation-method-path {
+  border: 1px solid #2e3035;
+  border-radius: 0.4rem;
+  background: #26272b;
+  color: #7cc4fa;
+  padding: 0.25rem 0.55rem;
+}
+
+.sl-openapi-snippets {
+  border-bottom-color: #2e3035;
+  background: #1e1f22;
+  padding: 0.75rem 1rem;
+}
+
+.sl-openapi-snippet-picker-value {
+  min-width: 3.2rem;
+  border-color: #2e3035;
+  border-radius: 999px;
+  background: #26272b;
+  color: transparent;
+  font-size: 0;
+  position: relative;
+}
+
+.sl-openapi-snippet-picker-value::after {
+  color: #c4c7c5;
+  content: 'REST';
+  font-size: 0.72rem;
+  inset: 0;
+  padding: 0.125rem 0.625rem;
+  position: absolute;
+}
+
+.sl-openapi-snippet .expressive-code,
+.sl-openapi-snippet .expressive-code .frame {
+  border: 0;
+  border-radius: 0.55rem;
+  background: #1e1f22;
+}
+
+.sl-openapi-snippet .expressive-code pre {
+  background: #1e1f22;
+}
+
+.sl-openapi-snippet .expressive-code .copy button {
+  border-color: #2e3035;
+  border-radius: 0.4rem;
+  background: #26272b;
+  color: #c4c7c5;
+}
+
+.sl-openapi-keys {
+  display: block;
+}
+
+.sl-openapi-keys .sl-openapi-key.sl-openapi-key {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: 0.55rem;
+  align-items: start;
+  border-top: 1px solid #2e3035;
+  padding-block: 0.9rem;
+}
+
+.sl-openapi-keys .sl-openapi-key .sl-openapi-key-name {
+  display: flex;
+  grid-column: 1;
+  grid-row: 1;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  color: #e8eaed;
+}
+
+.sl-openapi-key-name > strong {
+  font-weight: 700;
+}
+
+.sl-openapi-key-name:not(:has(.sl-openapi-key-required))::after {
+  border-radius: 999px;
+  background: #26272b;
+  color: #9aa0a6;
+  content: 'optional';
+  font-size: 0.7rem;
+  padding: 0.12rem 0.5rem;
+}
+
+.sl-openapi-key-required {
+  color: #ea6f66;
+  font-size: 0.7rem;
+}
+
+.sl-openapi-keys .sl-openapi-key .sl-openapi-key-description {
+  display: contents;
+  color: #c4c7c5;
+}
+
+.sl-openapi-keys .sl-openapi-key .sl-openapi-key-description > :first-child {
+  grid-column: 2;
+  grid-row: 1;
+  margin: 0;
+}
+
+.sl-openapi-keys .sl-openapi-key .sl-openapi-key-description > :not(:first-child) {
+  grid-column: 1 / -1;
+  grid-row: auto;
+  margin-top: 0.55rem;
+}
+
+.sl-openapi-key-description .sl-openapi-type {
+  display: inline-block;
+  border: 1px solid #2e3035;
+  border-radius: 0.35rem;
+  background: #26272b;
+  color: #c4e7ff;
+  font-family: var(--sl-font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 0.1rem 0.4rem;
+}
+
+@media (min-width: 72rem) {
+  .main-pane {
+    padding-inline: clamp(2rem, 5vw, 5rem);
+  }
+}

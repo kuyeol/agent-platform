@@ -1,0 +1,44 @@
+openapi: 3.1.0
+info:
+  title: API Reference Sample — Replace Before Publishing
+  version: 0.0.0-sample
+  description: >-
+    SAMPLE ONLY: this document is a rendering placeholder, not a description of
+    an implemented service or production API. Replace it with a verified
+    OpenAPI specification before publishing API contracts.
+servers:
+  - url: https://api.example.com
+    description: Reserved example domain; not a deployed service.
+paths:
+  /sample:
+    get:
+      operationId: sampleOperation
+      summary: Sample operation (placeholder)
+      description: This operation is illustrative only and is not implemented.
+      parameters:
+        - name: sampleId
+          in: query
+          description: Sample required parameter; placeholder only.
+          required: true
+          schema:
+            type: string
+          example: '[작성 예정]'
+        - name: limit
+          in: query
+          description: Sample optional parameter; placeholder only.
+          required: false
+          schema:
+            type: integer
+            minimum: 1
+          example: 1
+      responses:
+        '200':
+          description: Sample response (placeholder)
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  message:
+                    type: string
+                    const: sample

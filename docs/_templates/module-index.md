@@ -59,4 +59,3 @@ curl --request GET 'https://api.example.com/[작성 예정]' \
 
 - [저수준 구현 상세](internals.md)
 - [실행·이벤트 흐름](flow.md)
-- [설계 한계 및 개선 로드맵](hardening.md)
